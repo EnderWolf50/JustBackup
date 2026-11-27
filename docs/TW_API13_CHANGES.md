@@ -14,11 +14,21 @@ None. The branch is the upstream base unchanged.
 
 ## Build and package
 
-Build command: Not recorded.
+Build command, run from the repository root:
 
-Last verified build: Not recorded.
+```bash
+dotnet restore JustBackup/JustBackup.csproj --locked-mode "-p:DalamudLibPath=$DALAMUD_HOME/" --nologo
+dotnet build JustBackup/JustBackup.csproj -c Release --no-restore "-p:DalamudLibPath=$DALAMUD_HOME/" --nologo
+```
 
-Deployed copy (manifest file dated 2026-08-04):
+Last verified build: 2026-11-27, commit `a1ac4ac85`:
+
+- `DalamudApiLevel`: 13.
+- `AssemblyVersion`: 1.1.1.2.
+- Package: `JustBackup/bin/Release/JustBackup/latest.zip`.
+- `latest.zip` SHA-256: `3531cf7358b54d3069fab3d7bf11464ab6e08419a57f8eb3b7db1b59ed47179c`.
+
+Earlier deployed copy (manifest file dated 2026-08-04; not redeployed on 2026-11-27):
 
 - `DalamudApiLevel`: 13.
 - `AssemblyVersion`: 1.1.1.2.

@@ -31,6 +31,7 @@ public unsafe class JustBackup : IDalamudPlugin
     {
         P = this;
         ECommonsMain.Init(pluginInterface, this);
+        Loc.Init(pluginInterface);
         PatreonBanner.IsOfficialPlugin = () => true;
         config = Svc.PluginInterface.GetPluginConfig() as Config ?? new Config();
         windowSystem = new();
@@ -43,13 +44,14 @@ public unsafe class JustBackup : IDalamudPlugin
         Svc.PluginInterface.UiBuilder.OpenConfigUi += delegate { configWindow.IsOpen = true; };
         Svc.Commands.AddHandler("/justbackup", new Dalamud.Game.Command.CommandInfo(delegate { DoBackup(true); })
         {
-            HelpMessage = "do a manual backup"
+            HelpMessage = Loc.T("do a manual backup")
         });
         InternalLog.Debug($"Processor count: {Environment.ProcessorCount}");
     }
 
     public void Dispose()
     {
+        Loc.Dispose();
         ECommonsMain.Dispose();
         Svc.PluginInterface.UiBuilder.Draw -= windowSystem.Draw;
         Svc.Commands.RemoveHandler("/justbackup");
@@ -68,7 +70,7 @@ public unsafe class JustBackup : IDalamudPlugin
         {
             if(DateTimeOffset.Now.ToUnixTimeMilliseconds() - config.LastSuccessfulBackup < config.MinIntervalBetweenBackups * 60 * 1000)
             {
-                Notify.Info($"Backup skipped because {config.MinIntervalBetweenBackups} minutes did not passed yet since last backup");
+                Notify.Info(Loc.F("Backup skipped because {0} minutes did not passed yet since last backup", config.MinIntervalBetweenBackups));
                 return;
             }
         }
@@ -142,7 +144,7 @@ public unsafe class JustBackup : IDalamudPlugin
             catch (Exception e)
             {
                 PluginLog.Error($"Can't back up plugin configurations: {e.Message}\n{e.StackTrace ?? ""}");
-                Svc.PluginInterface.UiBuilder.AddNotification("Error creating plugin configuration backup:\n" + e.Message, this.Name, NotificationType.Error);
+                Svc.PluginInterface.UiBuilder.AddNotification(Loc.T("Error creating plugin configuration backup:\n") + e.Message, this.Name, NotificationType.Error);
             }
         }
         var daysToKeep = TimeSpan.FromDays(config.DaysToKeep);
@@ -337,7 +339,7 @@ public unsafe class JustBackup : IDalamudPlugin
                 }
                 if (pluginSuccess && gameSuccess)
                 {
-                    Notify.Success("Backup created successfully!");
+                    Notify.Success(Loc.T("Backup created successfully!"));
                     new TickScheduler(() =>
                     {
                         config.LastSuccessfulBackup = DateTimeOffset.Now.ToUnixTimeMilliseconds();
@@ -346,13 +348,13 @@ public unsafe class JustBackup : IDalamudPlugin
                 }
                 else
                 {
-                    Notify.Warning("There were errors while creating backup, please check log");
+                    Notify.Warning(Loc.T("There were errors while creating backup, please check log"));
                 }
             }
             catch(Exception ex)
             {
                 PluginLog.Error($"Error creating backup: {ex.Message}\n{ex.StackTrace ?? ""}");
-                Notify.Error("Could not create backup:\n" + ex.Message);
+                Notify.Error(Loc.T("Could not create backup:\n") + ex.Message);
             }
             try
             {
@@ -361,7 +363,7 @@ public unsafe class JustBackup : IDalamudPlugin
             catch (Exception ex)
             {
                 PluginLog.Error($"Error deleting temp files: {ex.Message}\n{ex.StackTrace ?? ""}");
-                Notify.Error("Error deleting temp files:\n" + ex.Message);
+                Notify.Error(Loc.T("Error deleting temp files:\n") + ex.Message);
             }
             if(loweredPrio)
             {

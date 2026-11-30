@@ -8,7 +8,7 @@ namespace JustBackup;
 
 internal class ModalWindowAskBackup : Window
 {
-    public ModalWindowAskBackup() : base("JustBackup - another instance is already running", ImGuiWindowFlags.NoCollapse | ImGuiWindowFlags.AlwaysAutoResize, true)
+    public ModalWindowAskBackup() : base(Loc.T("JustBackup - another instance is already running"), ImGuiWindowFlags.NoCollapse | ImGuiWindowFlags.AlwaysAutoResize, true)
     {
         this.IsOpen = false;
         this.RespectCloseHotkey = false;
@@ -17,8 +17,8 @@ internal class ModalWindowAskBackup : Window
 
     public override void Draw()
     {
-        ImGuiEx.Text($"Another backup is already in progress. \nAttempting to create new backup while old \n  is not yet finished may result both backups not being done properly.");
-        if (ImGui.Button($"Force stop old backup and create new backup"))
+        ImGuiEx.Text(Loc.T("Another backup is already in progress. \nAttempting to create new backup while old \n  is not yet finished may result both backups not being done properly."));
+        if (ImGui.Button(Loc.T("Force stop old backup and create new backup")))
         {
             try
             {
@@ -37,14 +37,14 @@ internal class ModalWindowAskBackup : Window
             catch(Exception ex )
             {
                 ex.Log();
-                Notify.Error("Could not terminate old backup");
+                Notify.Error(Loc.T("Could not terminate old backup"));
             }
         }
-        if(ImGui.Button($"Don't start new backup and let old backup finish"))
+        if(ImGui.Button(Loc.T("Don't start new backup and let old backup finish")))
         {
             this.IsOpen = false;
         }
-        if(ImGui.Button($"(not recommended) Run new backup anyway"))
+        if(ImGui.Button(Loc.T("(not recommended) Run new backup anyway")))
         {
             (ECommonsMain.Instance as JustBackup).DoBackupInternal();
             this.IsOpen = false;

@@ -1,0 +1,189 @@
+id	file	line	state	priority	en	terms	zh	note
+d311543e3e	JustBackup/Config.cs	8	preserve	-				
+11d91d2081	JustBackup/Config.cs	9	preserve	-				
+14dedcc8cc	JustBackup/Config.cs	22	preserve	-				
+ea6f45dbe3	JustBackup/ConfigWindow.cs	14	translate	P0	JustBackup configuration		JustBackup 設定	
+be94a783eb	JustBackup/ConfigWindow.cs	21	internal-id	-	restore			ImGuiEx.LineCentered ID
+64762e674e	JustBackup/ConfigWindow.cs	25	translate	P1	Read how to restore a backup		檢視如何還原備份	
+d99e28e556	JustBackup/ConfigWindow.cs	27	preserve	-	https://github.com/NightmareXIV/JustBackup/blob/master/README.md#restoring-a-backup			
+3939562964	JustBackup/ConfigWindow.cs	31	translate	P1	Custom backup path (by default: %localappdata%\\JustBackup):		自訂備份路徑（預設：%localappdata%\\JustBackup）：	
+969c4ef35f	JustBackup/ConfigWindow.cs	33	internal-id	-				
+d69f1d6eae	JustBackup/ConfigWindow.cs	34	translate	P1	Custom temporary files path (by default: %temp%):		自訂暫存檔案路徑（預設：%temp%）：	
+df53fa3813	JustBackup/ConfigWindow.cs	36	internal-id	-				
+95456d9ff3	JustBackup/ConfigWindow.cs	37	translate	P1	Automatically remove old backups		自動移除舊備份	
+45e6d43ddb	JustBackup/ConfigWindow.cs	41	translate	P1	Delete backups older than, days		刪除超過此天數的備份	
+737eb7bbbd	JustBackup/ConfigWindow.cs	44	translate	P1	Delete to recycle bin, if available.		若可用，刪除至資源回收筒。	
+3359b82467	JustBackup/ConfigWindow.cs	46	translate	P1	Always keep at least this number of backup regardless of their date		無論日期為何，永遠至少保留此數量的備份	
+45e94fb885	JustBackup/ConfigWindow.cs	50	translate	P1	Include plugin configurations		包含外掛設定	
+67e62d026e	JustBackup/ConfigWindow.cs	51	translate	P1	Include ALL files inside FFXIV's data folder into backup		將 FFXIV 資料夾中的所有檔案都納入備份	
+e96defcc94	JustBackup/ConfigWindow.cs	52	translate	P1	  (otherwise only config files will be saved, screenshots, logs, etc will be skipped)		  （否則僅儲存設定檔，截圖、記錄檔等將會略過）	
+a7cb7b1ddd	JustBackup/ConfigWindow.cs	53	translate	P1	Exclude replays from backup		從備份中排除回顧記錄	glossary: replay=回顧記錄 (from Addon:3055:0 Duty Records)
+6751fe2b26	JustBackup/ConfigWindow.cs	54	translate	P1	Use built-in zip method instead of 7-zip		使用內建 zip 壓縮方式而非 7-zip	
+f084ccbd9a	JustBackup/ConfigWindow.cs	55	translate	P1	7-zip archives are taking up to 15 times less space!		7-zip 壓縮檔佔用的空間最多可少 15 倍！	
+2ff544a223	JustBackup/ConfigWindow.cs	56	translate	P1	Do not restrict amount of resources 7-zip can use		不限制 7-zip 可使用的資源量	
+a8a0008580	JustBackup/ConfigWindow.cs	58	translate	P1	Minimal interval between backups, minutes		備份間的最短間隔，分鐘	
+48e41b56c9	JustBackup/ConfigWindow.cs	59	translate	P1	Backup will not be created if previous backup was created less than this amount of minutes. Note that only successfully completed backups will update interval.		若距離上次備份未滿此分鐘數，將不會建立備份。請注意，只有成功完成的備份才會更新間隔。	
+5078a47f41	JustBackup/ConfigWindow.cs	64	translate	P1	Open backup folder		開啟備份資料夾	
+78cf873daf	JustBackup/ConfigWindow.cs	70	translate	P1	Read how to restore a backup		檢視如何還原備份	
+550e0f99b9	JustBackup/ConfigWindow.cs	72	preserve	-	https://github.com/NightmareXIV/JustBackup/blob/master/README.md#restoring-a-backup			
+6cfc4152fa	JustBackup/ConfigWindow.cs	75	translate	P1	Open FFXIV configuration folder		開啟 FFXIV 設定資料夾	
+7dd846d47d	JustBackup/ConfigWindow.cs	79	translate	P1	Open plugins configuration folder		開啟外掛設定資料夾	
+b3cacd4c61	JustBackup/ConfigWindow.cs	85	translate	P1	Open current character's config directory		開啟目前角色的設定目錄	
+39f251c9a9	JustBackup/ConfigWindow.cs	87	preserve	-	FFXIV_CHR{0:X16}			character config folder name format
+f1e9f777e7	JustBackup/ConfigWindow.cs	89	translate	P1	Add identification info		新增識別資訊	
+ff51fe20a7	JustBackup/ConfigWindow.cs	93	preserve	-	FFXIV_CHR{0:X16}			character config folder name format
+cfb8ff2a09	JustBackup/ConfigWindow.cs	94	preserve	-	_{0}.dat			
+2fdfad591c	JustBackup/ConfigWindow.cs	96	translate	P0	Added identification info for current character		已為目前角色新增識別資訊	
+2ec8b04a8e	JustBackup/ConfigWindow.cs	99	translate	P0	Error while adding identification info for current character:\n		為目前角色新增識別資訊時發生錯誤：\n	
+9e667793d9	JustBackup/ConfigWindow.cs	102	translate	P1	Adds an empty file into character's config directory\n		在角色的設定目錄中新增一個空白檔案\n	
+b383cbbc30	JustBackup/ConfigWindow.cs	103	translate	P1	containing character's name and home world	Home World=原始 World#Addon:4728:0;!Home World=按原始 World排序#Addon:10954:0	內含角色名稱與原始 World	
+af32972e50	JustBackup/ConfigWindow.cs	113	preserve	-	x			single-character delete button symbol
+cd71d09272	JustBackup/ConfigWindow.cs	121	preserve	-	+			
+8599e07284	JustBackup/ConfigWindow.cs	131	translate	P1	Ignored (partial) Path		忽略的路徑（部分比對）	
+9468317e5a	JustBackup/ConfigWindow.cs	136	translate	P1	Override game configuration folder path:		覆寫遊戲設定資料夾路徑：	
+73fc9ae538	JustBackup/ConfigWindow.cs	138	internal-id	-				
+afe142fe2b	JustBackup/ConfigWindow.cs	140	translate	P1	Maximum threads		最大執行緒數	
+3e04e51b47	JustBackup/ConfigWindow.cs	142	translate	P1	Throttle copying, ms		複製節流，毫秒	
+1d68c349a4	JustBackup/ConfigWindow.cs	143	translate	P1	The higher this value, the longer backup creation will take but the less loaded your SSD/HDD will be. Increase this value if you're experiencing lag during backup process.		此數值越高，建立備份所需時間越長，但 SSD/HDD 的負載越低。如果在備份過程中感到延遲，請調高此數值。	
+1e2d0ae229	JustBackup/ConfigWindow.cs	149	internal-id	-	default			ImGuiEx.EzTabBar ID
+5a383d575d	JustBackup/ConfigWindow.cs	150	translate	P1	Settings		設定	
+84131d3d16	JustBackup/ConfigWindow.cs	151	translate	P1	Tools	!Tools=其他#Addon:14286:0	工具	
+9e89ea8fda	JustBackup/ConfigWindow.cs	152	translate	P1	Ignored pathes (beta)		忽略路徑（測試版）	
+aa21cc05f1	JustBackup/ConfigWindow.cs	153	translate	P1	Expert options		進階選項	
+d717d5446c	JustBackup/ConfigWindow.cs	162	translate	P0	Configuration saved		設定已儲存	
+bb62b9f057	JustBackup/Interop.cs	12	preserve	-	kernel32.dll			
+9cb40384a3	JustBackup/Interop.cs	16	preserve	-	kernel32.dll			
+1c8110c80c	JustBackup/Interop.cs	40	preserve	-	kernel32.dll			
+e030988387	JustBackup/Interop.cs	40	preserve	-	GetCurrentThread			
+b9c23bbef4	JustBackup/Interop.cs	43	preserve	-	kernel32.dll			
+a8a5b4120e	JustBackup/Interop.cs	43	preserve	-	GetLastError			
+12fec30b50	JustBackup/JustBackup.cs	22	preserve	-	JustBackup			
+102b1d074a	JustBackup/JustBackup.cs	23	preserve	-	How to restore a backup.url			bundled .url filename
+2f21f133ac	JustBackup/JustBackup.cs	45	preserve	-	/justbackup			
+3f7fe2cae0	JustBackup/JustBackup.cs	47	translate	P0	do a manual backup		手動執行備份	
+451d39bdb7	JustBackup/JustBackup.cs	49	log	-	Processor count: {0}			InternalLog.Debug
+4184c3af09	JustBackup/JustBackup.cs	57	preserve	-	/justbackup			
+658fe48c77	JustBackup/JustBackup.cs	64	preserve	-	JustBackup			
+76d3785520	JustBackup/JustBackup.cs	73	translate	P0	Backup skipped because {0} minutes did not passed yet since last backup		已略過備份，因為距離上次備份尚未經過 {0} 分鐘	
+d0bbfbeb14	JustBackup/JustBackup.cs	77	preserve	-	7zr.exe			
+85ab85ff47	JustBackup/JustBackup.cs	79	parser	-	7zr			
+c48493c37e	JustBackup/JustBackup.cs	91	log	-	Process {0}			
+053a75f944	JustBackup/JustBackup.cs	109	log	-	config.DaysToKeep={0}, which is invalid value and is reset to 0.			
+3a215a0a98	JustBackup/JustBackup.cs	114	log	-	config.DaysToKeep={0}, which is invalid value and is reset to 730.			
+e511859bc2	JustBackup/JustBackup.cs	119	log	-	config.BackupsToKeep={0}, which is invalid value and is reset to 0.			
+7bc78c3859	JustBackup/JustBackup.cs	124	preserve	-				
+c752b94eb4	JustBackup/JustBackup.cs	125	parser	-				
+3388bfbdb5	JustBackup/JustBackup.cs	127	preserve	-	JustBackup-{0}			temp folder prefix
+cdf6b9ece5	JustBackup/JustBackup.cs	131	preserve	-	JustBackup-{0}			temp folder prefix
+b53f210bdc	JustBackup/JustBackup.cs	133	log	-	Temp path is determined as {0}			
+7c800e6d8b	JustBackup/JustBackup.cs	146	log	-	Can't back up plugin configurations: {0}\n{1}			
+d31a4ace95	JustBackup/JustBackup.cs	146	log	-				
+6f681e77ef	JustBackup/JustBackup.cs	147	translate	P0	Error creating plugin configuration backup:\n		建立外掛設定備份時發生錯誤：\n	
+bfe0ae5452	JustBackup/JustBackup.cs	158	log	-	Backup path: {0}\nTemp folder: {1}\nFfxiv config folder: {2}\nPlugin config folder: {3}			
+2f16f6e1a7	JustBackup/JustBackup.cs	162	preserve	-	replay			subfolder exclusion name
+3bac760ab7	JustBackup/JustBackup.cs	174	log	-	Lowered worker thread priority			
+6c33b193e0	JustBackup/JustBackup.cs	179	log	-	Failed to lower worker thread priority: {0}			
+fc9c7977eb	JustBackup/JustBackup.cs	185	log	-	Cleaning up old temporary files			
+789544d7b8	JustBackup/JustBackup.cs	188	parser	-	JustBackup-			
+24fe2e2b67	JustBackup/JustBackup.cs	190	log	-	Cleanup path {0} contains invalid data. Skipping.			
+424837ec54	JustBackup/JustBackup.cs	196	log	-	Deleting old temporary directory {0}			
+c777d940b8	JustBackup/JustBackup.cs	208	log	-	Cleanup finished			
+9d1ce2a0a8	JustBackup/JustBackup.cs	215	preserve	-	game			backup archive subfolder name
+14cff5b023	JustBackup/JustBackup.cs	219	preserve	-	plugins			backup archive subfolder name
+e1cb2110c9	JustBackup/JustBackup.cs	224	log	-	Creating {0}			
+4006d3f909	JustBackup/JustBackup.cs	230	preserve	-	XIVLauncher			XIVLauncher folder name
+27c515ae7c	JustBackup/JustBackup.cs	231	preserve	-	dalamudConfig.json			
+ed17e7d0e3	JustBackup/JustBackup.cs	232	preserve	-	dalamudUI.ini			
+9e21552f32	JustBackup/JustBackup.cs	239	preserve	-	dalamudUI.ini			
+fcd9f4fc51	JustBackup/JustBackup.cs	244	log	-	Could not obtain Dalamud start info:\n{0}			
+59ba5ce36f	JustBackup/JustBackup.cs	246	log	-	Copying from {0} to {1}			
+aa517514ac	JustBackup/JustBackup.cs	248	log	-	Copying from {0} to {1}			
+f15ec103e3	JustBackup/JustBackup.cs	253	log	-	Error copying Dalamud configuration: {0}\n{1}			
+426b3b9de1	JustBackup/JustBackup.cs	253	log	-				
+cdf75e4fbb	JustBackup/JustBackup.cs	256	preserve	-	Backup-FFXIV-{0:yyyy-MM-dd HH-mm-ss-fffffff}			backup archive filename format
+40c265a037	JustBackup/JustBackup.cs	259	preserve	-	.zip			
+8bdb2f6f2b	JustBackup/JustBackup.cs	265	preserve	-	7zr.exe			
+72ee6cc504	JustBackup/JustBackup.cs	271	preserve	-	a			7zr CLI arg
+03a5dcbb9b	JustBackup/JustBackup.cs	272	preserve	-	-m0=LZMA2			7zr CLI arg
+0fa986a10a	JustBackup/JustBackup.cs	277	log	-	Threads to use: {0}			
+24cbebdba9	JustBackup/JustBackup.cs	278	preserve	-	-mmt1			7zr CLI arg
+b53ed4ff10	JustBackup/JustBackup.cs	284	preserve	-	-mmt{0}			7zr CLI arg
+a9d782c5f2	JustBackup/JustBackup.cs	287	preserve	-	-mx9			7zr CLI arg
+38cc6b84eb	JustBackup/JustBackup.cs	288	preserve	-	-t7z			7zr CLI arg
+d946361ef6	JustBackup/JustBackup.cs	289	preserve	-	.7z			
+8142dfac3e	JustBackup/JustBackup.cs	290	preserve	-	*			
+52a9629856	JustBackup/JustBackup.cs	295	log	-	7-zip output: {0}			
+a755374869	JustBackup/JustBackup.cs	302	log	-	7-zip exited with error code=			
+450f49ce1e	JustBackup/JustBackup.cs	305	log	-	Backup complete.			
+24c7c3ed3b	JustBackup/JustBackup.cs	308	log	-	Beginning auto-deletion of old backups			
+d56d694626	JustBackup/JustBackup.cs	312	parser	-	Backup-FFXIV-			
+a53e1b3ef6	JustBackup/JustBackup.cs	312	parser	-				
+850852a09d	JustBackup/JustBackup.cs	312	parser	-	.zip			
+ff65e34826	JustBackup/JustBackup.cs	312	parser	-				
+775fd886ac	JustBackup/JustBackup.cs	312	parser	-	.7z			
+6a52ffad58	JustBackup/JustBackup.cs	312	parser	-				
+adbd2f6cdd	JustBackup/JustBackup.cs	312	preserve	-	yyyy-MM-dd HH-mm-ss-fffffff			DateTimeOffset parse format
+84f95f5a03	JustBackup/JustBackup.cs	319	log	-	{0} backups found, {1} ordered to be kept, not deleting anything			
+10dd3ad99f	JustBackup/JustBackup.cs	327	log	-	Deleting outdated backup {0}.			
+3e5c53753c	JustBackup/JustBackup.cs	334	log	-	Finishing auto-deletion of old backups			
+58ea024ff1	JustBackup/JustBackup.cs	338	log	-	User disabled backup auto-deletion, skipping...			
+354e21f751	JustBackup/JustBackup.cs	342	translate	P0	Backup created successfully!		備份建立成功！	
+5ed18e4bbc	JustBackup/JustBackup.cs	351	translate	P0	There were errors while creating backup, please check log		建立備份時發生錯誤，請檢查記錄檔	
+574a9b3ef5	JustBackup/JustBackup.cs	356	log	-	Error creating backup: {0}\n{1}			
+85b71aaf87	JustBackup/JustBackup.cs	356	log	-				
+33b53aa01b	JustBackup/JustBackup.cs	357	translate	P0	Could not create backup:\n		無法建立備份：\n	
+5fddddd914	JustBackup/JustBackup.cs	365	log	-	Error deleting temp files: {0}\n{1}			
+f3e677ffc7	JustBackup/JustBackup.cs	365	log	-				
+288821e239	JustBackup/JustBackup.cs	366	translate	P0	Error deleting temp files:\n		刪除暫存檔案時發生錯誤：\n	
+8bcc0ed3b5	JustBackup/JustBackup.cs	375	log	-	Restored worker thread priority			
+427e4ca458	JustBackup/JustBackup.cs	379	log	-	Failed to restore worker thread priority: {0}			
+7512a4fd32	JustBackup/JustBackup.cs	390	preserve	-	configs			reflection field name
+d87bf85d21	JustBackup/JustBackup.cs	391	preserve	-	configDirectory			
+d8ab242f8a	JustBackup/JustBackup.cs	396	parser	-				
+7d9f33463c	JustBackup/JustBackup.cs	398	preserve	-	 			
+8023167c52	JustBackup/JustBackup.cs	412	log	-	Path {0} is forcibly excluded			
+505fc317be	JustBackup/JustBackup.cs	419	log	-	Creating {0}			
+be25a06796	JustBackup/JustBackup.cs	431	log	-	Path {0} is forcibly excluded			
+1e823768b6	JustBackup/JustBackup.cs	434	parser	-	.dat			
+e10c747e4a	JustBackup/JustBackup.cs	434	parser	-	.cfg			
+daa955f782	JustBackup/JustBackup.cs	436	log	-	Copying from {0} to {1}			
+63ee86098d	JustBackup/JustBackup.cs	459	log	-	Error copying file {0} to {1}: {2}\n{3}			
+2fb846d7c4	JustBackup/JustBackup.json	5	hardcoded	P0	Automatically backup your game and plugin configuration.		自動備份你的遊戲與外掛設定。	
+6f0384fae3	JustBackup/JustBackup.json	6	hardcoded	P0	This plugin automatically backups your game and plugin configurations upon game/plugin starting.		此外掛會在遊戲／外掛啟動時自動備份你的遊戲與外掛設定。	
+b5433ca49b	JustBackup/ModalWindowAskBackup.cs	11	translate	P0	JustBackup - another instance is already running		JustBackup - 另一個執行個體已在執行中	
+c2fc897249	JustBackup/ModalWindowAskBackup.cs	20	translate	P1	Another backup is already in progress. \nAttempting to create new backup while old \n  is not yet finished may result both backups not being done properly.	!Create New=新建肖像#Addon:14669:0	另一個備份已在進行中。\n在舊備份尚未完成時嘗試建立新備份，\n可能會導致兩個備份都無法正確完成。	
+3c7194f412	JustBackup/ModalWindowAskBackup.cs	21	translate	P1	Force stop old backup and create new backup	!Create New=新建肖像#Addon:14669:0	強制停止舊備份並建立新備份	
+bbcf79bbec	JustBackup/ModalWindowAskBackup.cs	25	preserve	-	7zr.exe			
+8283fabb31	JustBackup/ModalWindowAskBackup.cs	26	parser	-	7zr			
+0e914e6f07	JustBackup/ModalWindowAskBackup.cs	30	log	-	Terminating process {0} ({1})			
+f98f4f90d6	JustBackup/ModalWindowAskBackup.cs	40	translate	P0	Could not terminate old backup		無法終止舊備份	
+66c8aec0a6	JustBackup/ModalWindowAskBackup.cs	43	translate	P1	Don't start new backup and let old backup finish		不開始新備份，讓舊備份完成	
+9d674ea1de	JustBackup/ModalWindowAskBackup.cs	47	translate	P1	(not recommended) Run new backup anyway		（不建議）仍然執行新備份	
+bafc828c65	JustBackup/Utils.cs	11	preserve	-	pluginConfigs			
+7806f66ade	JustBackup/Utils.cs	11	preserve	-	vnavmesh			forced exclusion path component
+34cfd6a088	JustBackup/Utils.cs	11	preserve	-	meshcache			forced exclusion path component
+cbd75e68ec	JustBackup/Utils.cs	12	preserve	-	pluginConfigs			
+ac6009eddd	JustBackup/Utils.cs	12	preserve	-	MareSynchronos			
+348714a997	JustBackup/Utils.cs	12	preserve	-	eventlog			forced exclusion path component
+cc9909874d	JustBackup/Utils.cs	13	preserve	-	pluginConfigs			
+cf3aa2fa0b	JustBackup/Utils.cs	13	preserve	-	MareSynchronos			
+e1d3a7dec3	JustBackup/Utils.cs	13	preserve	-	tracelog			forced exclusion path component
+4e80cc164d	JustBackup/Utils.cs	14	preserve	-	pluginConfigs			
+704e903363	JustBackup/Utils.cs	14	preserve	-	Browsingway			forced exclusion path component
+f2c9e88fda	JustBackup/Utils.cs	14	preserve	-	cef-cache			forced exclusion path component
+de61a33ea1	JustBackup/Utils.cs	15	preserve	-	pluginConfigs			
+5f6059e86a	JustBackup/Utils.cs	15	preserve	-	Browsingway			forced exclusion path component
+8498a8e3bd	JustBackup/Utils.cs	15	preserve	-	dependencies			forced exclusion path component
+22efc7d98d	JustBackup/Utils.cs	16	preserve	-	pluginConfigs			
+d1a8c36720	JustBackup/Utils.cs	16	preserve	-	Splatoon			forced exclusion path component
+b5713a575f	JustBackup/Utils.cs	16	preserve	-	ScriptCache			
+1b95c02749	JustBackup/Utils.cs	17	preserve	-	pluginConfigs			
+ba73ae2d1b	JustBackup/Utils.cs	17	preserve	-	Splatoon			forced exclusion path component
+a3459c387b	JustBackup/Utils.cs	17	preserve	-	Logs			forced exclusion path component
+59287e224b	JustBackup/Utils.cs	18	preserve	-	pluginConfigs			
+3ffa0d6c78	JustBackup/Utils.cs	18	preserve	-	ResLogger2.Plugin			
+dc132cc2a3	JustBackup/Utils.cs	19	preserve	-	pluginConfigs			
+59aa26fce8	JustBackup/Utils.cs	19	preserve	-	AutoRetainer			
+f55e39719d	JustBackup/Utils.cs	19	preserve	-	session.lock			
+a5dda06db5	JustBackup/Utils.cs	38	preserve	-	JustBackupCheckFile			
+65862d038f	JustBackup/Utils.cs	39	preserve	-				

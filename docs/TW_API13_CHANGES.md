@@ -10,7 +10,7 @@
 
 ## Changes
 
-None. The branch is the upstream base unchanged.
+- Traditional Chinese (Taiwan) interface localization: added `JustBackup/Loc.cs`, embedded `JustBackup/Localization/zh-TW.json` (49 catalog entries) in `JustBackup/JustBackup.csproj`, recorded the string audit in `docs/zh-TW-inventory.tsv`, and wrapped player-facing UI, tab, tooltip, modal, notification, and command help strings in `JustBackup/JustBackup.cs`, `JustBackup/ConfigWindow.cs`, and `JustBackup/ModalWindowAskBackup.cs` with `Loc.T`/`Loc.F` (active only when Dalamud's `UiLanguage == "tw"`, falling back to English otherwise). Hard-coded the two manifest fields the catalog cannot reach: `Punchline` and `Description` in `JustBackup/JustBackup.json`.
 
 ## Build and package
 
@@ -37,7 +37,9 @@ Earlier deployed copy (manifest file dated 2026-08-04; not redeployed on 2026-11
 
 Confirmed in game: Not recorded.
 
-Pending: plugin load in the Taiwan client.
+Pending:
+- Plugin load in the Taiwan client.
+- With Dalamud language set to `tw`, open the JustBackup configuration window and verify all tabs (Settings, Tools, Ignored pathes, Expert options), tooltips, modal prompt, notifications, and `/justbackup` help message display in Traditional Chinese; then switch Dalamud to English and verify the interface reverts to English.
 
 ## Rebase policy
 

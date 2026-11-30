@@ -14,7 +14,7 @@ df53fa3813	JustBackup/ConfigWindow.cs	36	internal-id	-
 45e6d43ddb	JustBackup/ConfigWindow.cs	41	translate	P1	Delete backups older than, days		刪除超過此天數的備份	
 737eb7bbbd	JustBackup/ConfigWindow.cs	44	translate	P1	Delete to recycle bin, if available.		若可用，刪除至資源回收筒。	
 3359b82467	JustBackup/ConfigWindow.cs	46	translate	P1	Always keep at least this number of backup regardless of their date		無論日期為何，永遠至少保留此數量的備份	
-45e94fb885	JustBackup/ConfigWindow.cs	50	translate	P1	Include plugin configurations		包含外掛設定	
+45e94fb885	JustBackup/ConfigWindow.cs	50	translate	P1	Include plugin configurations	plugin=插件#glossary	包含插件設定	
 67e62d026e	JustBackup/ConfigWindow.cs	51	translate	P1	Include ALL files inside FFXIV's data folder into backup		將 FFXIV 資料夾中的所有檔案都納入備份	
 e96defcc94	JustBackup/ConfigWindow.cs	52	translate	P1	  (otherwise only config files will be saved, screenshots, logs, etc will be skipped)		  （否則僅儲存設定檔，截圖、記錄檔等將會略過）	
 a7cb7b1ddd	JustBackup/ConfigWindow.cs	53	translate	P1	Exclude replays from backup		從備份中排除回顧記錄	glossary: replay=回顧記錄 (from Addon:3055:0 Duty Records)
@@ -27,7 +27,7 @@ a8a0008580	JustBackup/ConfigWindow.cs	58	translate	P1	Minimal interval between b
 78cf873daf	JustBackup/ConfigWindow.cs	70	translate	P1	Read how to restore a backup		檢視如何還原備份	
 550e0f99b9	JustBackup/ConfigWindow.cs	72	preserve	-	https://github.com/NightmareXIV/JustBackup/blob/master/README.md#restoring-a-backup			
 6cfc4152fa	JustBackup/ConfigWindow.cs	75	translate	P1	Open FFXIV configuration folder		開啟 FFXIV 設定資料夾	
-7dd846d47d	JustBackup/ConfigWindow.cs	79	translate	P1	Open plugins configuration folder		開啟外掛設定資料夾	
+7dd846d47d	JustBackup/ConfigWindow.cs	79	translate	P1	Open plugins configuration folder		開啟插件設定資料夾	
 b3cacd4c61	JustBackup/ConfigWindow.cs	85	translate	P1	Open current character's config directory		開啟目前角色的設定目錄	
 39f251c9a9	JustBackup/ConfigWindow.cs	87	preserve	-	FFXIV_CHR{0:X16}			character config folder name format
 f1e9f777e7	JustBackup/ConfigWindow.cs	89	translate	P1	Add identification info		新增識別資訊	
@@ -78,7 +78,7 @@ cdf6b9ece5	JustBackup/JustBackup.cs	131	preserve	-	JustBackup-{0}			temp folder 
 b53f210bdc	JustBackup/JustBackup.cs	133	log	-	Temp path is determined as {0}			
 7c800e6d8b	JustBackup/JustBackup.cs	146	log	-	Can't back up plugin configurations: {0}\n{1}			
 d31a4ace95	JustBackup/JustBackup.cs	146	log	-				
-6f681e77ef	JustBackup/JustBackup.cs	147	translate	P0	Error creating plugin configuration backup:\n		建立外掛設定備份時發生錯誤：\n	
+6f681e77ef	JustBackup/JustBackup.cs	147	translate	P0	Error creating plugin configuration backup:\n	plugin=插件#glossary	建立插件設定備份時發生錯誤：\n	
 bfe0ae5452	JustBackup/JustBackup.cs	158	log	-	Backup path: {0}\nTemp folder: {1}\nFfxiv config folder: {2}\nPlugin config folder: {3}			
 2f16f6e1a7	JustBackup/JustBackup.cs	162	preserve	-	replay			subfolder exclusion name
 3bac760ab7	JustBackup/JustBackup.cs	174	log	-	Lowered worker thread priority			
@@ -140,7 +140,7 @@ f3e677ffc7	JustBackup/JustBackup.cs	365	log	-
 7512a4fd32	JustBackup/JustBackup.cs	390	preserve	-	configs			reflection field name
 d87bf85d21	JustBackup/JustBackup.cs	391	preserve	-	configDirectory			
 d8ab242f8a	JustBackup/JustBackup.cs	396	parser	-				
-7d9f33463c	JustBackup/JustBackup.cs	398	preserve	-	 			
+006ee67ff6	JustBackup/JustBackup.cs	398	preserve	-	\u0000			
 8023167c52	JustBackup/JustBackup.cs	412	log	-	Path {0} is forcibly excluded			
 505fc317be	JustBackup/JustBackup.cs	419	log	-	Creating {0}			
 be25a06796	JustBackup/JustBackup.cs	431	log	-	Path {0} is forcibly excluded			
@@ -148,8 +148,8 @@ be25a06796	JustBackup/JustBackup.cs	431	log	-	Path {0} is forcibly excluded
 e10c747e4a	JustBackup/JustBackup.cs	434	parser	-	.cfg			
 daa955f782	JustBackup/JustBackup.cs	436	log	-	Copying from {0} to {1}			
 63ee86098d	JustBackup/JustBackup.cs	459	log	-	Error copying file {0} to {1}: {2}\n{3}			
-2fb846d7c4	JustBackup/JustBackup.json	5	hardcoded	P0	Automatically backup your game and plugin configuration.		自動備份你的遊戲與外掛設定。	
-6f0384fae3	JustBackup/JustBackup.json	6	hardcoded	P0	This plugin automatically backups your game and plugin configurations upon game/plugin starting.		此外掛會在遊戲／外掛啟動時自動備份你的遊戲與外掛設定。	
+2fb846d7c4	JustBackup/JustBackup.json	5	hardcoded	P0	Automatically backup your game and plugin configuration.	plugin=插件#glossary	自動備份你的遊戲與插件設定。	
+6f0384fae3	JustBackup/JustBackup.json	6	hardcoded	P0	This plugin automatically backups your game and plugin configurations upon game/plugin starting.	plugin=插件#glossary	此插件會在遊戲／插件啟動時自動備份你的遊戲與插件設定。	
 b5433ca49b	JustBackup/ModalWindowAskBackup.cs	11	translate	P0	JustBackup - another instance is already running		JustBackup - 另一個執行個體已在執行中	
 c2fc897249	JustBackup/ModalWindowAskBackup.cs	20	translate	P1	Another backup is already in progress. \nAttempting to create new backup while old \n  is not yet finished may result both backups not being done properly.	!Create New=新建肖像#Addon:14669:0	另一個備份已在進行中。\n在舊備份尚未完成時嘗試建立新備份，\n可能會導致兩個備份都無法正確完成。	
 3c7194f412	JustBackup/ModalWindowAskBackup.cs	21	translate	P1	Force stop old backup and create new backup	!Create New=新建肖像#Addon:14669:0	強制停止舊備份並建立新備份	

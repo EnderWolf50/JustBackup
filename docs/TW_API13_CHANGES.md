@@ -2,9 +2,9 @@
 
 ## Lineage
 
-- Upstream: <https://github.com/NightmareXIV/JustBackup> (remote `origin`, default branch `master`).
+- Upstream: <https://github.com/NightmareXIV/JustBackup> (remote `upstream`, default branch `master`). The fork is remote `origin`.
 - Base: `abcd0319039660bcc3b9a079b8bb24d4ba8b09e6` ("7.3", committed 2025-08-07). No tag. At this commit `JustBackup/JustBackup.csproj` uses `Microsoft.NET.Sdk` with `DalamudPackager` 13.0.0, `ECommons` 3.0.0.18-api13, and `Version` 1.1.1.2. The repository names neither `Dalamud.NET.Sdk` nor `DalamudApiLevel`.
-- Evidence: `git log <base>..origin/master -G'Dalamud.NET.Sdk|DalamudApiLevel'` finds nothing, so the API move shows in `DalamudPackager` instead. The next upstream commit, `265f14849d0a7a98859e934b0fbf3a51d2157ddf` ("7.4", 2025-12-18), whose parent is the base, moves `DalamudPackager` from 13.0.0 to 14.0.0 and `ECommons` from 3.0.0.18-api13 to 3.1.0.2.
+- Evidence: `git log <base>..upstream/master -G'Dalamud.NET.Sdk|DalamudApiLevel'` finds nothing, so the API move shows in `DalamudPackager` instead. The next upstream commit, `265f14849d0a7a98859e934b0fbf3a51d2157ddf` ("7.4", 2025-12-18), whose parent is the base, moves `DalamudPackager` from 13.0.0 to 14.0.0 and `ECommons` from 3.0.0.18-api13 to 3.1.0.2.
 - Other remotes compared: none.
 - Local commits on `api13`: none.
 

@@ -2,7 +2,7 @@
   "Author": "NightmareXIV",
   "Name": "JustBackup",
   "InternalName": "JustBackup",
-  "Punchline": "自動備份你的遊戲與外掛設定。",
-  "Description": "此外掛會在遊戲／外掛啟動時自動備份你的遊戲與外掛設定。",
+  "Punchline": "自動備份你的遊戲與插件設定。",
+  "Description": "此插件會在遊戲／插件啟動時自動備份你的遊戲與插件設定。",
   "RepoUrl": "https://github.com/NightmareXIV/JustBackup"
 }

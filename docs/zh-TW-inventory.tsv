@@ -150,7 +150,7 @@ daa955f782	JustBackup/JustBackup.cs	436	log	-	Copying from {0} to {1}
 63ee86098d	JustBackup/JustBackup.cs	459	log	-	Error copying file {0} to {1}: {2}\n{3}			
 2fb846d7c4	JustBackup/JustBackup.json	5	hardcoded	P0	Automatically backup your game and plugin configuration.	plugin=插件#glossary	自動備份你的遊戲與插件設定。	
 6f0384fae3	JustBackup/JustBackup.json	6	hardcoded	P0	This plugin automatically backups your game and plugin configurations upon game/plugin starting.	plugin=插件#glossary	此插件會在遊戲／插件啟動時自動備份你的遊戲與插件設定。	
-b5433ca49b	JustBackup/ModalWindowAskBackup.cs	11	translate	P0	JustBackup - another instance is already running	!instance=分線#glossary	JustBackup - 另一個執行個體已在執行中	
+b5433ca49b	JustBackup/ModalWindowAskBackup.cs	11	translate	P0	JustBackup - another instance is already running	!instance=分流#glossary	JustBackup - 另一個執行個體已在執行中	
 c2fc897249	JustBackup/ModalWindowAskBackup.cs	20	translate	P1	Another backup is already in progress. \nAttempting to create new backup while old \n  is not yet finished may result both backups not being done properly.	!Create New=新建肖像#Addon:14669:0	另一個備份已在進行中。\n在舊備份尚未完成時嘗試建立新備份，\n可能會導致兩個備份都無法正確完成。	
 3c7194f412	JustBackup/ModalWindowAskBackup.cs	21	translate	P1	Force stop old backup and create new backup	!Create New=新建肖像#Addon:14669:0	強制停止舊備份並建立新備份	
 bbcf79bbec	JustBackup/ModalWindowAskBackup.cs	25	preserve	-	7zr.exe			
